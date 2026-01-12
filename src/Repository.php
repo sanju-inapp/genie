@@ -1,6 +1,6 @@
 <?php
 
-namespace Optimus\Genie;
+namespace SanjuInapp\Genie;
 
 use Illuminate\Database\DatabaseManager;
 use Illuminate\Database\Eloquent\Collection;

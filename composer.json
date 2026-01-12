@@ -1,8 +1,8 @@
 {
-    "name": "optimus/genie",
+    "name": "sanju-inapp/genie",
     "autoload": {
         "psr-4": {
-            "Optimus\\Genie\\": "src/"
+            "SanjuInapp\\Genie\\": "src/"
         }
     },
     "require": {
