@@ -1,0 +1,25 @@
+{
+    "name": "optimus/genie",
+    "autoload": {
+        "psr-4": {
+            "Optimus\\Genie\\": "src/"
+        }
+    },
+    "require": {
+        "illuminate/database": "^12.0",
+        "sanju-inapp/bruno": "^1.0"
+    },
+    "require-dev": {
+        "mockery/mockery": "1.6.*",
+        "phpunit/phpunit": "^11.0",
+        "php-coveralls/php-coveralls": "2.7.*"
+    },
+    "autoload-dev": {
+		"files": [
+			"tests/TestCase.php"
+		]
+	},
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "license": "MIT"
+}
